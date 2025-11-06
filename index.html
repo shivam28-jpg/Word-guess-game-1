@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Word Guess — Web Game</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Word Guess</h1>
+      <p class="subtitle">Guess the secret word — click letters or type on your keyboard</p>
+    </header>
+
+    <section class="game-panel">
+      <div class="top-row">
+        <div class="stats">
+          <div>Wrong: <span id="wrongCount">0</span> / <span id="maxWrong">6</span></div>
+          <div>Score: <span id="score">0</span></div>
+        </div>
+        <div class="controls">
+          <button id="newBtn" class="btn">New Word</button>
+          <button id="hintBtn" class="btn alt">Hint</button>
+        </div>
+      </div>
+
+      <div class="word-box" id="wordBox" aria-live="polite"></div>
+
+      <div class="keyboard" id="keyboard"></div>
+
+      <div class="custom">
+        <input id="customWord" placeholder="Add a custom word (press Enter to add)" />
+        <button id="addWordBtn" class="btn small">Add</button>
+      </div>
+
+      <div id="message" class="message"></div>
+    </section>
+
+    <footer class="footer">
+      <small>Built with ❤️ — Share the link with your professors</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
